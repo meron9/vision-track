@@ -1,0 +1,10 @@
+2026-06-13 17:14:14,329 | ERROR | visiontrack.app | Stream processing failed
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\meir\vision-track\app.py", line 116, in _run_stream
+    raise RuntimeError(f"Cannot open video source: {settings['source']}")
+RuntimeError: Cannot open video source: 1
+2026-06-13 17:14:22,975 | ERROR | visiontrack.app | Stream processing failed
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\meir\vision-track\app.py", line 116, in _run_stream
+    raise RuntimeError(f"Cannot open video source: {settings['source']}")
+RuntimeError: Cannot open video source: 1

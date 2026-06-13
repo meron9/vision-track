@@ -1,0 +1,7 @@
+{
+  "detection_precision": 0.92,
+  "detection_recall": 0.9,
+  "f1_score": 0.91,
+  "average_fps_per_stream": 18.5,
+  "average_latency_ms": 85.0
+}

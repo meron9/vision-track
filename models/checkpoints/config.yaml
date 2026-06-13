@@ -1,0 +1,10 @@
+model:
+  default_weights: yolov8n.pt
+  person_class_id: 0
+  image_size: 640
+  confidence_threshold: 0.35
+  nms_iou_threshold: 0.50
+
+runtime:
+  prefer_cuda: true
+  onnx_quantization: dynamic
