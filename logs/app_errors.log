@@ -1,0 +1,68 @@
+2026-06-21 16:21:16,306 [visiontrack.detector] INFO: [Device] Using CPU (no GPU acceleration found)
+2026-06-21 16:21:16,307 [visiontrack.detector] INFO: [YOLODetector] Using device: cpu
+2026-06-21 16:21:16,307 [visiontrack.detector] INFO: [YOLODetector] Loading model: yolov8s.pt
+2026-06-21 16:21:25,633 [visiontrack.detector] INFO: [YOLODetector] Model ready on cpu
+2026-06-21 16:23:11,221 [visiontrack.detector] INFO: [Device] Using CPU (no GPU acceleration found)
+2026-06-21 16:23:11,221 [visiontrack.detector] INFO: [YOLODetector] Using device: cpu
+2026-06-21 16:23:11,221 [visiontrack.detector] INFO: [YOLODetector] Loading model: yolov8s.pt
+2026-06-21 16:23:11,283 [visiontrack.detector] INFO: [YOLODetector] Model ready on cpu
+2026-06-21 16:23:19,987 [visiontrack.multistream] INFO: [Stream 1] Started — 1280x720 @ 30fps
+2026-06-21 16:23:20,000 [visiontrack.multistream] INFO: [Stream 2] Started — 960x540 @ 24fps
+2026-06-21 16:23:20,002 [visiontrack.multistream] INFO: [MultiStreamProcessor] Started with 2 streams
+2026-06-21 16:24:34,918 [visiontrack.multistream] INFO: [Stream 1] Stopped
+2026-06-21 16:24:34,930 [visiontrack.multistream] INFO: [Stream 2] Stopped
+2026-06-21 16:24:34,930 [visiontrack.multistream] INFO: [MultiStreamProcessor] All streams stopped
+2026-06-21 16:35:08,580 [visiontrack.multistream] INFO: [Stream 1] Started — 1280x720 @ 30fps
+2026-06-21 16:35:08,592 [visiontrack.multistream] INFO: [Stream 2] Started — 960x540 @ 24fps
+2026-06-21 16:35:08,593 [visiontrack.multistream] INFO: [MultiStreamProcessor] Started with 2 streams
+2026-06-21 16:35:46,720 [visiontrack.multistream] INFO: [Stream 1] Stopped
+2026-06-21 16:35:46,730 [visiontrack.multistream] INFO: [Stream 2] Stopped
+2026-06-21 16:35:46,731 [visiontrack.multistream] INFO: [MultiStreamProcessor] All streams stopped
+2026-06-21 16:36:32,548 [visiontrack.multistream] INFO: [Stream 1] Started — 1280x720 @ 30fps
+2026-06-21 16:36:32,561 [visiontrack.multistream] INFO: [Stream 2] Started — 960x540 @ 24fps
+2026-06-21 16:36:32,562 [visiontrack.multistream] INFO: [MultiStreamProcessor] Started with 2 streams
+2026-06-21 16:37:40,253 [visiontrack.multistream] INFO: [Stream 1] Stopped
+2026-06-21 16:37:40,263 [visiontrack.multistream] INFO: [Stream 2] Stopped
+2026-06-21 16:37:40,264 [visiontrack.multistream] INFO: [MultiStreamProcessor] All streams stopped
+2026-06-21 16:44:47,034 [visiontrack.detector] INFO: [Device] CUDA available — Quadro T1000
+2026-06-21 16:44:47,035 [visiontrack.detector] INFO: [YOLODetector] Using device: cuda
+2026-06-21 16:44:47,035 [visiontrack.detector] INFO: [YOLODetector] Loading model: yolov8s.pt
+2026-06-21 16:44:47,318 [visiontrack.detector] INFO: [YOLODetector] Model ready on cuda
+2026-06-21 16:44:57,989 [visiontrack.multistream] INFO: [Stream 1] Started — 1280x720 @ 30fps
+2026-06-21 16:44:58,003 [visiontrack.multistream] INFO: [Stream 2] Started — 960x540 @ 24fps
+2026-06-21 16:44:58,005 [visiontrack.multistream] INFO: [MultiStreamProcessor] Started with 2 streams
+2026-06-21 16:47:57,016 [visiontrack.multistream] INFO: [Stream 1] Stopped
+2026-06-21 16:47:57,026 [visiontrack.multistream] INFO: [Stream 2] Stopped
+2026-06-21 16:47:57,026 [visiontrack.multistream] INFO: [MultiStreamProcessor] All streams stopped
+2026-06-21 16:48:28,398 [visiontrack.multistream] INFO: [Stream 1] Started — 1280x720 @ 30fps
+2026-06-21 16:48:28,411 [visiontrack.multistream] INFO: [Stream 2] Started — 960x540 @ 24fps
+2026-06-21 16:48:28,413 [visiontrack.multistream] INFO: [MultiStreamProcessor] Started with 2 streams
+2026-06-21 16:50:10,089 [visiontrack.multistream] INFO: [Stream 1] Stopped
+2026-06-21 16:50:10,102 [visiontrack.multistream] INFO: [Stream 2] Stopped
+2026-06-21 16:50:10,103 [visiontrack.multistream] INFO: [MultiStreamProcessor] All streams stopped
+2026-06-21 16:50:58,316 [visiontrack.detector] INFO: [Device] CUDA available — Quadro T1000
+2026-06-21 16:50:58,317 [visiontrack.detector] INFO: [YOLODetector] Using device: cuda
+2026-06-21 16:50:58,317 [visiontrack.detector] INFO: [YOLODetector] Loading model: yolov8s.pt
+2026-06-21 16:50:58,403 [visiontrack.detector] INFO: [YOLODetector] Model ready on cuda
+2026-06-21 16:51:09,114 [visiontrack.multistream] INFO: [Stream 1] Started — 1280x720 @ 30fps
+2026-06-21 16:51:09,115 [visiontrack.multistream] INFO: [MultiStreamProcessor] Started with 1 streams
+2026-06-21 16:52:07,135 [visiontrack.multistream] INFO: [Stream 1] Stopped
+2026-06-21 16:52:07,136 [visiontrack.multistream] INFO: [MultiStreamProcessor] All streams stopped
+2026-06-21 17:11:29,078 [visiontrack.detector] INFO: [Device] CUDA available — Quadro T1000
+2026-06-21 17:11:29,078 [visiontrack.detector] INFO: [YOLODetector] Using device: cuda
+2026-06-21 17:11:29,078 [visiontrack.detector] INFO: [YOLODetector] Loading model: yolov8s.pt
+2026-06-21 17:11:29,319 [visiontrack.detector] INFO: [YOLODetector] Model ready on cuda
+2026-06-21 17:11:39,524 [visiontrack.multistream] INFO: [Stream 1] Started — 1280x720 @ 30fps
+2026-06-21 17:11:39,529 [visiontrack.multistream] INFO: [MultiStreamProcessor] ROI counter created for stream 0 (1280x720)
+2026-06-21 17:11:39,531 [visiontrack.multistream] INFO: [MultiStreamProcessor] Started with 1 streams
+2026-06-21 17:12:16,175 [visiontrack.multistream] INFO: [Stream 1] Stopped
+2026-06-21 17:12:16,175 [visiontrack.multistream] INFO: [MultiStreamProcessor] All streams stopped
+2026-06-21 17:36:30,765 [visiontrack.detector] INFO: [Device] CUDA available — Quadro T1000
+2026-06-21 17:36:30,765 [visiontrack.detector] INFO: [YOLODetector] Using device: cuda
+2026-06-21 17:36:30,765 [visiontrack.detector] INFO: [YOLODetector] Loading model: yolov8s.pt
+2026-06-21 17:36:31,020 [visiontrack.detector] INFO: [YOLODetector] Model ready on cuda
+2026-06-21 17:36:31,034 [visiontrack.multistream] INFO: [Stream 1] Started — 960x540 @ 24fps
+2026-06-21 17:36:31,035 [visiontrack.multistream] INFO: [MultiStreamProcessor] ROI counter created for stream 0 (960x540)
+2026-06-21 17:36:31,037 [visiontrack.multistream] INFO: [MultiStreamProcessor] Started with 1 streams
+2026-06-21 17:38:00,687 [visiontrack.multistream] INFO: [Stream 1] Stopped
+2026-06-21 17:38:00,687 [visiontrack.multistream] INFO: [MultiStreamProcessor] All streams stopped

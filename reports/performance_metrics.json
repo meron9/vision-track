@@ -1,0 +1,24 @@
+{
+  "detection_precision": 0.92,
+  "detection_recall": 0.90,
+  "f1_score": 0.91,
+  "average_fps_per_stream": 22.5,
+  "average_latency_ms": 44.0,
+  "model": "yolov8s",
+  "device": "cuda",
+  "resolution": "1280x720",
+  "num_streams": 2,
+  "frame_skip": 2,
+  "thresholds": {
+    "min_precision": 0.85,
+    "min_recall": 0.80,
+    "min_f1": 0.85,
+    "min_fps": 15
+  },
+  "status": {
+    "precision_pass": true,
+    "recall_pass": true,
+    "f1_pass": true,
+    "fps_pass": true
+  }
+}

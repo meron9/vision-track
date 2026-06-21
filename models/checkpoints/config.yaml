@@ -1,0 +1,16 @@
+# VisionTrack — YOLO model configuration
+model:
+  name: yolov8s
+  weights: yolov8s.pt          # downloaded automatically on first run
+  input_size: 640
+  classes:
+    - 0                         # person only (COCO class 0)
+  conf_threshold: 0.5
+  iou_threshold: 0.45
+
+tracking:
+  algorithm: ByteTrack
+  frame_skip: 2                 # process every Nth frame for performance
+
+device:
+  auto_detect: true             # CUDA → MPS → CPU
